@@ -1,4 +1,4 @@
-# BÀI GHIM
+### BÀI GHIM
 
 TÌM HIỂU MỌI THỨ VỀ ROM
 
