@@ -90,7 +90,7 @@ Flash qua twrp (flash trước khi flash ROM)
 
 https://drive.google.com/…/1EnTAQHpjHNpO0jy92n9TrBvln…/view…
 
-### CÁCH PORT ROM GSI ÁCH PORT ROM GSI
+### CÁCH PORT ROM GSI
 
 https://github.com/toan704/PortGSI
 
