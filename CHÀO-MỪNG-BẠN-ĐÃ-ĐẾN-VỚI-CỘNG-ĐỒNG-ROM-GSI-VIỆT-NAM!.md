@@ -1,6 +1,4 @@
-CHÀO MỪNG BẠN ĐÃ ĐẾN VỚI CỘNG ĐỒNG ROM GSI VIỆT NAM!
-
-BÀI GHIM
+# BÀI GHIM
 
 TÌM HIỂU MỌI THỨ VỀ ROM
 
