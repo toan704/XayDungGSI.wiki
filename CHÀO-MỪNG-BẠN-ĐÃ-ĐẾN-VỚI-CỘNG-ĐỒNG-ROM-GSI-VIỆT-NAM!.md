@@ -6,7 +6,7 @@ Cùng là bản ROM đó các máy để có thể flash được (Thông thư�
 ```
 Vì đây là bản ROM quốc dân nên sẽ flash được trên máy này nhưng không được trên máy kia là chuyện bình thường, ổn định hay không còn tuỳ thuộc vào vendor trên máy của bạn vì vậy phải test mới biết được.
 
-- Định dạng rom: .img (Khác với ROM bình thường <.zip> nên cách flash cũng khác)
+- Định dạng rom: <.img> (Khác với ROM bình thường <.zip> nên cách flash cũng khác)
 
 - Nếu bạn đang bắt tay vào flash ROM thì nên chọn ROM AOSP đa phần đều tương thích tốt trên các máy
 
