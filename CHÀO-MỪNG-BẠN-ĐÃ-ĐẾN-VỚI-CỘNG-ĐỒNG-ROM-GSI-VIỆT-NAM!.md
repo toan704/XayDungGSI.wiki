@@ -1,4 +1,4 @@
-### Bài Ghim Chính Thức Cộng Đồng ROM GSI Việt Nam
+### Bài Ghim Chính Thức
 ### 1. Giới Thiệu
 ROM GSI là loại ROM có khả năng dùng chung, thực ra là chỉ một file system duy nhất (ROM thông thường sẽ kèm theo boot, vendor...).
 ```
