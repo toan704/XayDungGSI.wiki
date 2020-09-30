@@ -68,22 +68,25 @@ AOSP (Nên chọn ROM này vì tương thích khá tốt)
 
 http://gg.gg/fixgsi
 
-
-### Kinh nghiệm vặt
-
-•	Lựa chọn ROM
-
-- Muốn dùng ổn định thì nên flash ở TWRP (qua fastboot thì vẫn được nhưng mình từng gặp phải khi lúc flash qua fastboot thì bị lỗi+Lag hơn hẳn khả năng cao ảnh hưởng từ việc Cáp+Command trên Window )
-
-- Mẹo chọn ROM: Các bạn chú ý về các Log ROM nó sẽ hiển thị từ máy nào, bạn hãy chọn thiết bị có tỉ lệ màn hình hù hợp và không bị khuyết tật, vì nó ảnh hưởng khá nhiều đến Framework trên máy,mà Framework nó đảm nhận toàn bộ việc máy bạn có boot lên hay không.
-
+Fix lỗi không đăng nhập được CHplay GSI
+Tải về:
+https://drive.google.com/file/d/1QPNaz1412I3r6uc0AoespszWNglJzaTx/view?usp=drivesdk
+B1
+Vào đường dẫn:
+system/product/priv-app 
+B2
+Tạo folder đặt tên cho nó là: GSM
+B3
+Coppy apk vừa tải vào
+B4
+Cấp quyền 644
+B5
+Reboot
 
 ### Fix Lỗi ROM <Auto>
 Flash: TWRP
 1.Fix Tìm Thiết Bị MIUI GSI
 https://drive.google.com/file/d/1OA4pIzFq3Ttzw6HxExcRn14MLYUqsrtw/view?usp=drivesdk
-
-
 
 ### Tối Ưu 
 
@@ -96,6 +99,15 @@ https://bom.to/IQFe8O
 Flash qua twrp (flash trước khi flash ROM)
 
 https://drive.google.com/…/1EnTAQHpjHNpO0jy92n9TrBvln…/view…
+
+### Kinh nghiệm vặt
+
+•	Lựa chọn ROM
+
+- Muốn dùng ổn định thì nên flash ở TWRP (qua fastboot thì vẫn được nhưng mình từng gặp phải khi lúc flash qua fastboot thì bị lỗi+Lag hơn hẳn khả năng cao ảnh hưởng từ việc Cáp+Command trên Window )
+
+- Mẹo chọn ROM: Các bạn chú ý về các Log ROM nó sẽ hiển thị từ máy nào, bạn hãy chọn thiết bị có tỉ lệ màn hình hù hợp và không bị khuyết tật, vì nó ảnh hưởng khá nhiều đến Framework trên máy,mà Framework nó đảm nhận toàn bộ việc máy bạn có boot lên hay không.
+
 
 ### CÁCH PORT ROM GSI (Video Chi Tiết)
 
