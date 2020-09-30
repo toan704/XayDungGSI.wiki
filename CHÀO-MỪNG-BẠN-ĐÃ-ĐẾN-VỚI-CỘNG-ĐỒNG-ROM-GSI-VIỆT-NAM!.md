@@ -90,6 +90,12 @@ Flash:TWRP
 1.Fix Tìm Thiết Bị MIUI GSI
 https://drive.google.com/file/d/1OA4pIzFq3Ttzw6HxExcRn14MLYUqsrtw/view?usp=drivesdk
 
+2. Fix Volte
+
+FlasH TWRP
+
+https://drive.google.com/file/d/1CAtZBSnuy67i3d3JDZbRtmX5eoOtCnot/view?usp=drivesdk
+
 ### Tối Ưu 
 
 - Cử chỉ vuốt mượt hơn ( flash TWRP )
