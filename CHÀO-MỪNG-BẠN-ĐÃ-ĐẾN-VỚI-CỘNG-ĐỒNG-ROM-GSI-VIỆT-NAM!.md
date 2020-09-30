@@ -64,7 +64,7 @@ AOSP (Nên chọn ROM này vì tương thích khá tốt)
 
 6. https://mirrors.lolinet.com/firmware/gsi/
 
-### Fix lỗi ROM <Thủ Công>
+### Fix lỗi ROM Thủ Công
 
 http://gg.gg/fixgsi
 
