@@ -92,7 +92,7 @@ https://drive.google.com/file/d/1OA4pIzFq3Ttzw6HxExcRn14MLYUqsrtw/view?usp=drive
 
 2. Fix Volte
 
-FlasH TWRP
+Flash TWRP
 
 https://drive.google.com/file/d/1CAtZBSnuy67i3d3JDZbRtmX5eoOtCnot/view?usp=drivesdk
 
