@@ -64,7 +64,7 @@ AOSP (Nên chọn ROM này vì tương thích khá tốt)
 
 6. https://mirrors.lolinet.com/firmware/gsi/
 
-•	Fix lỗi ROM <Thủ Công>
+### Fix lỗi ROM <Thủ Công>
 
 http://gg.gg/fixgsi
 
@@ -83,8 +83,10 @@ Cấp quyền 644
 B5
 Reboot
 
-### Fix Lỗi ROM <Auto>
-Flash: TWRP
+### Fix Lỗi ROM Tự động
+
+Flash:TWRP
+
 1.Fix Tìm Thiết Bị MIUI GSI
 https://drive.google.com/file/d/1OA4pIzFq3Ttzw6HxExcRn14MLYUqsrtw/view?usp=drivesdk
 
