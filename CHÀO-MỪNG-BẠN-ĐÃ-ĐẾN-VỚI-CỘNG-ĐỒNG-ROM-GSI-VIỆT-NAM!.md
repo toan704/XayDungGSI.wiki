@@ -78,7 +78,7 @@ http://gg.gg/fixgsi
 - Mẹo chọn ROM: Các bạn chú ý về các Log ROM nó sẽ hiển thị từ máy nào, bạn hãy chọn thiết bị có tỉ lệ màn hình hù hợp và không bị khuyết tật, vì nó ảnh hưởng khá nhiều đến Framework trên máy,mà Framework nó đảm nhận toàn bộ việc máy bạn có boot lên hay không.
 
 
-###Fix Vặt 
+### Fix Vặt 
 1.Fix Tìm Thiết Bị MIUI GSI
 https://drive.google.com/file/d/1OA4pIzFq3Ttzw6HxExcRn14MLYUqsrtw/view?usp=drivesdk
 
