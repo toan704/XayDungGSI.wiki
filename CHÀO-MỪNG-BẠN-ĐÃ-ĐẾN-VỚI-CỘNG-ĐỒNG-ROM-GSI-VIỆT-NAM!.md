@@ -47,7 +47,8 @@ Cách Flash ROM:
 http://gg.gg/flashgsi
 
 ### Nguồn Tải ROM GSI
-
+Nguồn được cập nhật thường xuyên:
+https://docs.google.com/document/d/106UruZWw6LJd180X4qoXQ1EDsDjJBkDvdWPTsqYmA1s/edit
 AOSP (Nên chọn ROM này vì tương thích khá tốt)
 
  http://gg.gg/aosprom
