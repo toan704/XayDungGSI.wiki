@@ -116,6 +116,19 @@ https://drive.google.com/…/1EnTAQHpjHNpO0jy92n9TrBvln…/view…
 - Muốn dùng ổn định thì nên flash ở TWRP (qua fastboot thì vẫn được nhưng mình từng gặp phải khi lúc flash qua fastboot thì bị lỗi+Lag hơn hẳn khả năng cao ảnh hưởng từ việc Cáp+Command trên Window )
 
 - Mẹo chọn ROM: Các bạn chú ý về các Log ROM nó sẽ hiển thị từ máy nào, bạn hãy chọn thiết bị có tỉ lệ màn hình hù hợp và không bị khuyết tật, vì nó ảnh hưởng khá nhiều đến Framework trên máy,mà Framework nó đảm nhận toàn bộ việc máy bạn có boot lên hay không.
+Một vài thủ thuật chọn ROM GSI mà bạn nên biết.
+- Ưu tiên ROM thuần
+- Ưu tiên ROM Build thẳng ra GSI thay vì Port từ các ROM OEM hay Custom của máy khác 
+Phân biệt ROM build thẳng và ROM Port 
+Đơn giản ROM Port nó sẽ log cho chúng ta biết được port từ máy nào như hình ảnh
+- Đa phần ROM Port đều Port cho thiết bị ARM 64, còn thiết bị khác thì KHÔNG HỖ TRỢ
+- Lỗi: ROM PORT sẽ nhiều lỗi và khó lên hơn
+Ví dụ: Cùng 1 bản ROM OneUI nhưng được Port từ thiết bị galaxy A50 lúc flash sẽ gặp lỗi khác với galaxy a70
+Kết luận:
+- ROM build sẽ ngon hơn.
+- ROM Port thì đa dạng để trải nghiệm hơn nhưng gặp nhiều vấn đề phiền phức.
+- Việc lựa chọn ở đây nó nhằm vào mục đích khác nhau
+* ROM Port ở đây là được Port từ ROM <.zip> sang <.img> (.zip: dành cho thiết bị cụ thể, .img: nhiều thiết bị)
 
 
 ### CÁCH PORT ROM GSI (Video Chi Tiết)
