@@ -39,6 +39,7 @@ http://gg.gg/flashgsi
 
 # Nguồn Tải ROM GSI
 Nguồn được cập nhật thường xuyên:
+- Lưu ý: Tải ROM về giải nén ra đuôi <.img>
 ```
 https://docs.google.com/document/d/106UruZWw6LJd180X4qoXQ1EDsDjJBkDvdWPTsqYmA1s/edit
 ```
