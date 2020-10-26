@@ -31,7 +31,7 @@ Cách Unlock:
 
 http://gg.gg/gsiunlock
 
-3.### Flash ROM theo mong muốn
+### 3.Flash ROM theo mong muốn
 
 Cách Flash ROM:
 
