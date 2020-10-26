@@ -39,12 +39,16 @@ http://gg.gg/flashgsi
 
 # Nguồn Tải ROM GSI
 Nguồn được cập nhật thường xuyên:
+```
 https://docs.google.com/document/d/106UruZWw6LJd180X4qoXQ1EDsDjJBkDvdWPTsqYmA1s/edit
-
+```
 ROM AOSP
+```
 http://gg.gg/aosprom
+```
 AOSP (Nên chọn ROM này vì tương thích khá tốt)
 Ngoài ra,
+```
 1. https://github.com/phhusson/treble_experimentations/wiki/Generic-System-Image-%28GSI%29-list
 
 2. https://t.me/TrebleExperience
@@ -56,8 +60,11 @@ Ngoài ra,
 5. https://t.me/expresslukegsi
 
 6. https://mirrors.lolinet.com/firmware/gsi/
+```
 # FIX LỖI ROM - Tối ưu - Mẹo chọn ROM...
+```
 https://docs.google.com/document/d/1oCWDnspOhW03lSZ3k68SVM3oiug8sgORrf10PPc8Gnk/edit?usp=sharing
+```
 ### CÁCH PORT ROM GSI (Video Chi Tiết)
 https://youtu.be/rRSf-d-NZdU
 ### Tham Gia Group Tái Chế System ở Telegram để tìm hiểu sâu hơn về ROM:
