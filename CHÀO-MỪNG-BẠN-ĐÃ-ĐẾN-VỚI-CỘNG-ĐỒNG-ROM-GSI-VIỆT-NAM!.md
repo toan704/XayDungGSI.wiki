@@ -1,5 +1,5 @@
 ### Bài Ghim Chính Thức
-### 1. Giới Thiệu
+# Giới Thiệu
 ROM GSI là loại ROM có khả năng dùng chung, thực ra là chỉ một file system duy nhất (ROM thông thường sẽ kèm theo boot, vendor...).
 Hiểu đơn giản ROM này flash được trên mọi máy
 ### Nhưng phải thoả mãn 2 điều kiện:
@@ -37,7 +37,7 @@ Cách Flash ROM:
 
 http://gg.gg/flashgsi
 
-### Nguồn Tải ROM GSI
+# Nguồn Tải ROM GSI
 Nguồn được cập nhật thường xuyên:
 https://docs.google.com/document/d/106UruZWw6LJd180X4qoXQ1EDsDjJBkDvdWPTsqYmA1s/edit
 
