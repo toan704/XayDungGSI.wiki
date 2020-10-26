@@ -2,7 +2,7 @@
 ### 1. Giới Thiệu
 ROM GSI là loại ROM có khả năng dùng chung, thực ra là chỉ một file system duy nhất (ROM thông thường sẽ kèm theo boot, vendor...).
 Hiểu đơn giản ROM này flash được trên mọi máy
-Nhưng phải thoả mãn 2 điều kiện:
+### Nhưng phải thoả mãn 2 điều kiện:
 - thiết bị đó phải hỗ trợ treble
 - thiết bị phải được unlockbootloader
 ### 1.Check Hỗ Trợ Treble:
